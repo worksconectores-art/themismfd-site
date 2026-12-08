@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow"><title>Privacy Policy — PublicPlug-in</title><style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0b0f16;color:#dbe4f0;font:16px/1.7 Inter,system-ui,Segoe UI,Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(rgba(120,160,210,.04) 1px,transparent 1px) 0 0/56px 56px,linear-gradient(90deg,rgba(120,160,210,.04) 1px,transparent 1px) 0 0/56px 56px,radial-gradient(700px 480px at 80% 0%,rgba(41,182,246,.08),transparent 70%)}
+main{max-width:820px;margin:28px auto 56px;padding:34px 40px 44px;background:#121a26;border:1px solid rgba(120,160,210,.16);border-radius:10px;position:relative}
+main::before{content:"";position:absolute;left:0;top:0;width:34px;height:2px;background:#4fc3f7;box-shadow:0 0 10px rgba(79,195,247,.7)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:26px;padding-bottom:18px;border-bottom:1px solid rgba(120,160,210,.16)}
+.brand{font:600 14px Poppins,Inter,sans-serif;letter-spacing:.1em;color:#fff;text-decoration:none}
+.lang a{color:#a3b1c6;text-decoration:none;margin-left:12px;font-size:14px}.lang a.on{color:#4fc3f7;border-bottom:1px solid #4fc3f7}
+h1{font:600 30px/1.2 Poppins,Inter,sans-serif;letter-spacing:-.015em;color:#fff;margin:0 0 6px}
+h2{font:600 18px Poppins,Inter,sans-serif;color:#7fd6fb;margin:32px 0 8px}p,li{color:#c9d4e3}a{color:#7fd6fb}ul{padding-left:22px}
+.upd{color:#a3b1c6;font-size:14px;margin:0 0 20px}.box{border:1px solid rgba(79,195,247,.35);border-left:3px solid #4fc3f7;border-radius:8px;padding:14px 18px;background:rgba(79,195,247,.06);margin:18px 0}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0}th,td{border:1px solid rgba(120,160,210,.2);padding:9px 11px;text-align:left;vertical-align:top}th{background:#161e2a;color:#fff;font-weight:600}td{color:#c9d4e3}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid rgba(120,160,210,.16);color:#a3b1c6;font-size:14px}</style></head>
+<body><main><div class="top"><a class="brand" href="/">PUBLICPLUG-IN</a><span class="lang"><a class="" href="/publicplugin/privacidade/">Português</a><a class="on" href="/publicplugin/privacidade/en/">English</a><a class="" href="/publicplugin/privacidade/es/">Español</a></span></div>
+<h1>Privacy Policy</h1><p class="upd">Last updated: December 2, 2026 · THEMISMFD</p>
+<p>This policy explains how <b>PublicPlug-in</b> (“the app”) handles personal data, in line with Brazil’s General Data Protection Law (LGPD, Law No. 13,709/2018).</p>
+<div class="box"><b>In short:</b> the app runs 100% on your phone. We have no server and no email-and-password accounts, and we (THEMISMFD) <b>do not receive or store</b> your Google key, your face or your apps. Everything stays encrypted on your device only.</div>
+<h2>1. Controller and contact</h2>
+<p>The app is offered by <b>THEMISMFD</b>. Because data stays only on your device, you are effectively the controller. Privacy contact: <a href="mailto:worksconectores@gmail.com">worksconectores@gmail.com</a>.</p>
+<h2>2. What the app does</h2>
+<p>PublicPlug-in helps developers upload builds (AAB) of their Android apps to Google Play and, on the Pro plan, manage test tracks, the store listing, testers and reviews. The app talks <b>directly from your phone to the Google Play API</b>, using your own service account.</p>
+<h2>3. Data handled and where it lives</h2>
+<table><tr><th>Data</th><th>Purpose</th><th>How it is stored</th></tr><tr><td>Google service account JSON key</td><td>Talk to the Google Play API on your behalf</td><td>Encrypted (AES-256-GCM) with an Android Keystore key that opens only with your face and strong biometrics. On the device only; it goes only to Google, to obtain authorization</td></tr><tr><td>Numeric face model (facial proportions, recognition vector and descriptors of visible marks such as moles)</td><td>Confirm it is you before the key is used</td><td>Numbers only, <b>no photos or video</b>. Encrypted with a Keystore key, on the device only. Never sent to anyone</td></tr><tr><td>Front camera image</td><td>Face check and liveness</td><td>Processed instantly in memory; not saved, not sent and never logged</td></tr><tr><td>Face attempt counter</td><td>Progressive lockout against break-in attempts</td><td>On the device only</td></tr><tr><td>Service account email and project ID; your apps’ package names and display names; activity log (action, app, date, versionCode and track)</td><td>List your apps and show you the history</td><td>On the device only</td></tr><tr><td>Chosen AAB file</td><td>Upload to Google Play</td><td>Read from your device and sent straight to Google; it does not pass through any server of ours and is not copied</td></tr><tr><td>Pro subscription (purchase)</td><td>Unlock the plan’s features</td><td>Processed by Google Play. The app only keeps, on the device, whether the plan is active</td></tr></table>
+<p>Google Play data that the app reads on your behalf (tracks, listing, testers, reviews) is shown to you and <b>is not stored</b> beyond the activity log above.</p>
+<h2>4. Camera permission</h2>
+<p>The camera is used <b>only</b> to enroll and verify your face. Without the permission the key cannot be used. Recognition runs on the device itself (ML Kit and a face-recognition model bundled in the app), and images are never sent out. This is not a 3D depth-sensor scan: it uses the regular camera and, after the face, always also requires Android’s strong biometrics.</p>
+<h2>5. Legal bases (LGPD, art. 7 and 11)</h2>
+<p>The face model may be considered biometric data (sensitive personal data). It is handled only with your <b>specific and highlighted consent</b>, given when you enroll your face, for the sole purpose of protecting your account key. You can withdraw consent at any time by deleting the face and data in the app. Other data is handled to perform the service you asked for.</p>
+<h2>6. Sharing</h2>
+<ul><li><b>Google LLC:</b> the app sends requests and files to the Google Play Developer API (Android Publisher) and to Google’s authorization service, using your key, to carry out what you ask. Google’s own policy also applies.</li><li><b>Google Play Billing:</b> the Pro subscription is billed by Google Play.</li><li>We do not sell data and use no advertising or third-party analytics.</li></ul>
+<h2>7. International transfer</h2>
+<p>Google may process requests outside Brazil. We do not receive that data.</p>
+<h2>8. Retention and deletion</h2>
+<p>Data stays on the device until you delete it under <b>Account → Delete my data</b>, which removes the key, the face model, the app list and the history. Uninstalling the app also erases everything. Your apps and data on Google Play are not affected; to revoke access on Google’s side, remove the service account in the Play Console. See <a href="/publicplugin/excluir-conta/">Delete data</a>.</p>
+<h2>9. Your rights</h2>
+<p>You may request confirmation of processing, access, correction, deletion, portability, information about sharing and withdrawal of consent. Since we do not hold your data, you exercise these rights directly in the app. Questions or complaints: <a href="mailto:worksconectores@gmail.com">worksconectores@gmail.com</a>. You may also contact Brazil’s data protection authority (ANPD).</p>
+<h2>10. Security</h2>
+<p>Encryption in Android’s secure keystore, strong biometrics required on every use, liveness challenges chosen at random, progressive lockout after failures, invalidation of the face and key if another biometric is enrolled on the device, screen-capture protection and HTTPS-only connections. No system is infallible: keep your device updated and revoke the key at Google if you lose your phone.</p>
+<h2>11. Children</h2>
+<p>The app is not directed to people under 18.</p>
+<h2>12. Changes</h2>
+<p>We may update this policy; relevant changes will be announced in the app.</p>
+<footer><a href="/publicplugin/privacidade/en/">Privacy</a> · <a href="/publicplugin/termos/en/">Terms of use</a> · <a href="/publicplugin/excluir-conta/en/">Delete data</a><br><a href="/">Back to the app</a></footer></main></body></html>
