@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow"><title>Política de Privacidade — PublicPlug-in</title><style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0b0f16;color:#dbe4f0;font:16px/1.7 Inter,system-ui,Segoe UI,Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(rgba(120,160,210,.04) 1px,transparent 1px) 0 0/56px 56px,linear-gradient(90deg,rgba(120,160,210,.04) 1px,transparent 1px) 0 0/56px 56px,radial-gradient(700px 480px at 80% 0%,rgba(41,182,246,.08),transparent 70%)}
+main{max-width:820px;margin:28px auto 56px;padding:34px 40px 44px;background:#121a26;border:1px solid rgba(120,160,210,.16);border-radius:10px;position:relative}
+main::before{content:"";position:absolute;left:0;top:0;width:34px;height:2px;background:#4fc3f7;box-shadow:0 0 10px rgba(79,195,247,.7)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:26px;padding-bottom:18px;border-bottom:1px solid rgba(120,160,210,.16)}
+.brand{font:600 14px Poppins,Inter,sans-serif;letter-spacing:.1em;color:#fff;text-decoration:none}
+.lang a{color:#a3b1c6;text-decoration:none;margin-left:12px;font-size:14px}.lang a.on{color:#4fc3f7;border-bottom:1px solid #4fc3f7}
+h1{font:600 30px/1.2 Poppins,Inter,sans-serif;letter-spacing:-.015em;color:#fff;margin:0 0 6px}
+h2{font:600 18px Poppins,Inter,sans-serif;color:#7fd6fb;margin:32px 0 8px}p,li{color:#c9d4e3}a{color:#7fd6fb}ul{padding-left:22px}
+.upd{color:#a3b1c6;font-size:14px;margin:0 0 20px}.box{border:1px solid rgba(79,195,247,.35);border-left:3px solid #4fc3f7;border-radius:8px;padding:14px 18px;background:rgba(79,195,247,.06);margin:18px 0}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0}th,td{border:1px solid rgba(120,160,210,.2);padding:9px 11px;text-align:left;vertical-align:top}th{background:#161e2a;color:#fff;font-weight:600}td{color:#c9d4e3}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid rgba(120,160,210,.16);color:#a3b1c6;font-size:14px}</style></head>
+<body><main><div class="top"><a class="brand" href="/">PUBLICPLUG-IN</a><span class="lang"><a class="on" href="/publicplugin/privacidade/">Português</a><a class="" href="/publicplugin/privacidade/en/">English</a><a class="" href="/publicplugin/privacidade/es/">Español</a></span></div>
+<h1>Política de Privacidade</h1><p class="upd">Última atualização: 02/12/2026 · THEMISMFD</p>
+<p>Esta política explica como o <b>PublicPlug-in</b> (“o app”) trata dados pessoais, em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD).</p>
+<div class="box"><b>Em resumo:</b> o app funciona 100% no seu celular. Não temos servidor, não temos conta com e-mail e senha, e nós (THEMISMFD) <b>não recebemos nem guardamos</b> a sua chave do Google, o seu rosto ou os seus apps. Tudo fica criptografado só no seu aparelho.</div>
+<h2>1. Controlador e contato</h2>
+<p>O app é oferecido por <b>THEMISMFD</b>. Como os dados ficam somente no seu aparelho, o controlador efetivo é você. Contato para assuntos de privacidade: <a href="mailto:worksconectores@gmail.com">worksconectores@gmail.com</a>.</p>
+<h2>2. O que o app faz</h2>
+<p>O PublicPlug-in ajuda desenvolvedores a enviar versões (AAB) de seus aplicativos Android ao Google Play e, no plano Pro, a gerenciar faixas de teste, página da loja, testadores e avaliações. O app conversa <b>diretamente do seu celular com a API do Google Play</b>, usando a sua própria conta de serviço.</p>
+<h2>3. Dados tratados e onde ficam</h2>
+<table><tr><th>Dado</th><th>Para quê</th><th>Como é guardado</th></tr><tr><td>Chave JSON da conta de serviço do Google</td><td>Falar com a API do Google Play em seu nome</td><td>Cifrada (AES-256-GCM) com chave do cofre seguro do Android (Keystore), que só abre com o seu rosto e a sua biometria forte. Só no aparelho; vai apenas ao Google, para obter autorização</td></tr><tr><td>Modelo numérico do rosto (proporções do rosto, vetor de reconhecimento e descritores de marcas visíveis, como pintas)</td><td>Confirmar que é você antes de usar a chave</td><td>Somente números, <b>sem fotos nem vídeo</b>. Cifrado com chave do Keystore, só no aparelho. Nunca é enviado a ninguém</td></tr><tr><td>Imagem da câmera frontal</td><td>Verificação do rosto e prova de vida</td><td>Processada na hora, na memória; não é gravada, não é enviada e não gera registro</td></tr><tr><td>Contador de tentativas de rosto</td><td>Bloqueio progressivo contra tentativas de invasão</td><td>Só no aparelho</td></tr><tr><td>E-mail e ID do projeto da conta de serviço; nomes de pacote e nomes de exibição dos seus apps; registro de atividade (ação, app, data, versionCode e faixa)</td><td>Listar seus apps e mostrar o histórico a você</td><td>Só no aparelho</td></tr><tr><td>Arquivo AAB escolhido</td><td>Enviar ao Google Play</td><td>Lido do seu aparelho e enviado direto ao Google; não passa por nenhum servidor nosso e não é copiado</td></tr><tr><td>Assinatura Pro (compra)</td><td>Liberar as funções do plano</td><td>Processada pelo Google Play. O app só guarda, no aparelho, se o plano está ativo</td></tr></table>
+<p>Dados do Google Play que o app lê em seu nome (faixas, página da loja, testadores, avaliações) são exibidos a você e <b>não são armazenados</b> além do registro de atividade acima.</p>
+<h2>4. Permissão da câmera</h2>
+<p>A câmera é usada <b>somente</b> para cadastrar e verificar o seu rosto. Sem a permissão, a chave não pode ser usada. O reconhecimento é feito no próprio aparelho (ML Kit e um modelo de reconhecimento facial embutido no app), sem enviar imagens para fora. O app não é um escaneamento 3D com sensor de profundidade: usa a câmera comum e, depois do rosto, sempre exige também a biometria forte do Android.</p>
+<h2>5. Bases legais (LGPD, art. 7º e art. 11)</h2>
+<p>O modelo do rosto pode ser considerado dado biométrico (dado pessoal sensível). Ele é tratado apenas com o seu <b>consentimento específico e destacado</b>, dado ao cadastrar o rosto, para a finalidade exclusiva de proteger a chave da sua conta. Você pode revogar o consentimento a qualquer momento apagando o rosto e os dados no app. Os demais dados são tratados para a execução do serviço que você solicitou.</p>
+<h2>6. Compartilhamento</h2>
+<ul><li><b>Google LLC:</b> o app envia requisições e arquivos à API do Google Play Developer (Android Publisher) e ao serviço de autorização do Google, usando a sua chave, para executar as ações que você pede. Vale também a política do Google.</li><li><b>Google Play Billing:</b> a assinatura Pro é cobrada pelo Google Play.</li><li>Não vendemos dados e não usamos publicidade nem ferramentas de análise de terceiros.</li></ul>
+<h2>7. Transferência internacional</h2>
+<p>O Google pode processar as requisições fora do Brasil. Nós não recebemos esses dados.</p>
+<h2>8. Retenção e exclusão</h2>
+<p>Os dados ficam no aparelho até você apagá-los em <b>Conta → Excluir meus dados</b>, que remove a chave, o modelo do rosto, a lista de apps e o histórico. Desinstalar o app também apaga tudo. Seus apps e dados no Google Play não são afetados; para revogar o acesso no Google, remova a conta de serviço no Play Console. Veja <a href="/publicplugin/excluir-conta/">Excluir dados</a>.</p>
+<h2>9. Seus direitos</h2>
+<p>Você pode solicitar confirmação do tratamento, acesso, correção, eliminação, portabilidade, informação sobre compartilhamento e revogação do consentimento. Como não guardamos seus dados, você exerce esses direitos diretamente no app. Dúvidas ou reclamações: <a href="mailto:worksconectores@gmail.com">worksconectores@gmail.com</a>. Você também pode recorrer à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+<h2>10. Segurança</h2>
+<p>Criptografia no cofre seguro do Android, biometria forte obrigatória a cada uso, prova de vida com desafios aleatórios, bloqueio progressivo após falhas, invalidação do rosto e da chave se outra biometria for cadastrada no aparelho, tela protegida contra captura e conexões somente por HTTPS. Nenhum sistema é infalível: mantenha o aparelho atualizado e revogue a chave no Google se perder o celular.</p>
+<h2>11. Crianças</h2>
+<p>O app não é direcionado a menores de 18 anos.</p>
+<h2>12. Alterações</h2>
+<p>Podemos atualizar esta política; mudanças relevantes serão avisadas no app.</p>
+<footer><a href="/publicplugin/privacidade/">Privacidade</a> · <a href="/publicplugin/termos/">Termos de uso</a> · <a href="/publicplugin/excluir-conta/">Excluir dados</a><br><a href="/">Voltar ao app</a></footer></main></body></html>
